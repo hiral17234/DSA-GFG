@@ -1,0 +1,28 @@
+class Solution {
+  public:
+    int closestNumber(int n, int m) {
+      
+      long long nn = n;
+      long long mm = m;
+      long long q = nn/mm;
+       
+      long long first = mm*q;
+       
+       long long second = (nn*mm > 0)? (mm*(q+1)) : (mm*(q-1));
+       
+       long long dist1 = abs(nn-first);
+       long long dist2 = abs(nn-second);
+       
+       if(dist1<dist2) return first;
+       if(dist2<dist1) return second;
+       
+       if(dist1==dist2) {
+           if(abs(first)>=abs(second)) return first;
+           else return second;
+       }
+       
+       
+       
+        
+    }
+};
