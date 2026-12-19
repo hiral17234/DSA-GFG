@@ -1,0 +1,13 @@
+class Solution {
+  public:
+    int maximizeMoney(int n, int k) {
+        // code here
+        long long amount = 0;
+        
+        for(double i = 1; i<=n; i = i+2) {
+            amount += k;
+        }
+        
+        return amount;
+    }
+};
