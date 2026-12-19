@@ -1,0 +1,31 @@
+class Solution {
+  public:
+    vector<int> quadraticRoots(int a, int b, int c) {
+        // code here
+        long long d = 1LL*b*b-4*a*c;
+        
+        double root1, root2;
+        
+        if(d<0) return {-1};
+        
+        else{
+            
+            double sqrtD = sqrt((long long)d);
+            
+            root1 = (-b + sqrtD)/(2*a);
+            root2 = (-b - sqrtD)/(2*a);
+            
+            
+        }
+        
+        int f1 = floor(root1);
+        int f2 = floor(root2);
+            
+        if(f1>=f2) {
+            return {f1, f2};
+        }
+        else { 
+            return {f2, f1};
+        }
+    }
+};
